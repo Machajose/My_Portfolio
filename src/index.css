@@ -40,3 +40,20 @@ section[id] { scroll-margin-top: 70px; }
   html { scroll-behavior: auto; }
   .project svg * { animation: none !important; }
 }
+html.dark {
+  color-scheme: dark;
+  --color-slide: #100f22;
+  --color-ink: #eceaf8;
+}
+html.dark .bg-white { background-color: #1a1933; }
+html.dark .bg-ink { background-color: #1f1c47; }
+html.dark button.bg-ink, html.dark a.bg-ink { background-color: #5b3fa8; }
+html.dark .text-violet { color: #b8a6f5; }
+html.dark .chip { background: #100f22; }
+html.dark .portrait, html.dark .bg-\[\#e6e1fa\] { background-color: #282550; }
+html.dark .bg-\[\#fbe4ea\] { background-color: #3b2036; }
+html.dark .bg-\[\#eceaf8\] { background-color: #24224a; }
+html.dark .bg-rose-50 { background-color: #3d1d30; }
+html.dark .bg-amber-50 { background-color: #3a2e17; }
+html.dark .eyepiece { background: #34315f; }
+html.dark circle[stroke='#e8e6f2'] { stroke: #34315f; }
