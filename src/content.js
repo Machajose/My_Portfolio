@@ -62,7 +62,7 @@ export const projects = [
 export const journey = [
   { when: '2019 to 2022', title: 'Kagumo High School', text: 'KCSE mean grade B+.' },
   { when: 'December 2025', title: 'Software engineering certificate', text: 'Scholarship with Power Learn Project.' },
-  { when: 'July 2026', title: 'Second place with Hakiki', text: 'Digital Health Financing Hackathon. Our team won an internship at Strathmore University.' },
+  { when: 'July 2026', title: 'Second place, Digital Health Financing Hackathon', text: 'Our team won an internship at Strathmore University.' },
   { when: 'October 2026', title: 'Green Tech Strathmore Hackathon', text: 'Built Harvestly on Oracle Cloud with a team of five.' },
   { when: 'December 2027', title: 'BSc Medical Laboratory Sciences', text: 'Expected graduation from Murang’a University of Technology.' },
 ]

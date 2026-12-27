@@ -26,7 +26,7 @@ export default function ClaimCheck() {
         </div>
         <div className="relative size-20 shrink-0" aria-live="polite">
           <svg viewBox="0 0 80 80" className="-rotate-90">
-            <circle cx="40" cy="40" r="34" fill="none" stroke="#e8e6f2" strokeWidth="8" />
+            <circle cx="40" cy="40" r="34" fill="none" stroke="#dcebe6" strokeWidth="8" />
             <motion.circle
               cx="40" cy="40" r="34" fill="none" strokeWidth="8" strokeLinecap="round"
               initial={{ pathLength: 0 }}

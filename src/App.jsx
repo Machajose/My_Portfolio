@@ -8,7 +8,6 @@ import ThemeToggle from './components/ThemeToggle.jsx'
 
 const nav = [
   ['#about', 'About'],
-  ['#hakiki', 'Hakiki'],
   ['#work', 'Projects'],
   ['#journey', 'Journey'],
   ['#contact', 'Contact'],
@@ -105,7 +104,7 @@ export default function App() {
   I’m Joseph, a fourth-year Medical Laboratory Sciences student in Kenya. I’m working towards healthcare where emerging technology makes diagnosis faster, records more reliable and financing fairer.
 </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#hakiki" className="btn bg-violet text-white">See what I’m building</a>
+              <a href="#work" className="btn bg-violet text-white">See my projects</a>
               <CvButton />
               <a href="#contact" className="btn border-2 border-ink/20">Work with me</a>
             </div>
@@ -127,7 +126,7 @@ export default function App() {
             <div className="mt-14 grid overflow-hidden rounded-3xl md:grid-cols-2">
               {[
                 ['At the bench', bench, 'bg-[#fbe4ea]'],
-                ['At the keyboard', keyboard, 'bg-[#e6e1fa]'],
+                ['At the keyboard', keyboard, 'bg-[#d3ece3]'],
               ].map(([title, items, bg]) => (
                 <div key={title} className={`${bg} p-7 sm:p-10`}>
                   <h3 className="font-display text-2xl font-bold">{title}</h3>
@@ -140,37 +139,26 @@ export default function App() {
           </div>
         </section>
 
-        <section id="hakiki" className="bg-ink py-20 text-white">
-          <div className="wrap grid items-start gap-12 lg:grid-cols-2">
-            <div>
-              <h2 className="h2">Hakiki catches claim errors before they cost a hospital time</h2>
-              <p className="mt-5 max-w-xl text-lg text-white/80">
-                During my attachment, claims officers showed us how claims to the Social Health Authority pass through several reviews, where avoidable errors delay the money hospitals depend on. Hakiki checks a draft claim first, scores it and explains each problem in plain language. The officer still makes the decision.
-              </p>
-              <dl className="mt-8 space-y-5">
-                {[
-                  ['My role', 'Founder. I spoke with claims officers and, with my team, interviewed Kirinyaga County’s Head of Insurance and a claims management lead. Our backend engineer did most of the technical build.'],
-                  ['So far', 'A working prototype, and second place at a Digital Health Financing Hackathon in July 2026.'],
-                  ['Next', 'Complete Digital Health Agency registration, then pursue a partnership agreement with Kerugoya Level 5 Hospital.'],
-                ].map(([term, text]) => (
-                  <div key={term} className="border-l-4 border-eosin pl-4">
-                    <dt className="font-display font-bold">{term}</dt>
-                    <dd className="text-white/75">{text}</dd>
-                  </div>
-                ))}
-              </dl>
-              <a href="https://github.com/Linnnetteseven/claimsense" className="mt-8 inline-block font-semibold underline">Read the Hakiki code</a>
-            </div>
-            <ClaimCheck />
-          </div>
-        </section>
-
         <section id="work" className="wrap py-20">
-          <h2 className="h2">Other things I’ve helped build</h2>
+          <h2 className="h2">Projects I’m proud of</h2>
           <div className="mt-10 space-y-6">
+            <article className="grid items-center overflow-hidden rounded-3xl bg-white lg:grid-cols-2">
+              <div className="p-7 md:p-10">
+                <h3 className="font-display text-3xl font-bold">Hakiki</h3>
+                <p className="text-sm font-semibold text-violet">Health insurance claims</p>
+                <p className="mt-3 max-w-xl text-ink/75">
+                  Checks a claim before it is submitted, scores it and explains each problem in plain language. The idea came from conversations with claims officers during my clinical attachment. Our backend engineer did most of the technical build.
+                </p>
+                <p className="mt-3 text-sm text-ink/55">Second place, Digital Health Financing Hackathon, July 2026</p>
+                <a href="https://github.com/Linnnetteseven/claimsense" className="mt-5 inline-block font-semibold underline">View Hakiki code</a>
+              </div>
+              <div className="bg-[#e3f1ec] p-4 sm:p-6">
+                <ClaimCheck />
+              </div>
+            </article>
             {projects.map((p, i) => (
               <article key={p.id} className="project grid overflow-hidden rounded-3xl bg-white md:grid-cols-5">
-                <div className={`grid place-items-center bg-[#eceaf8] p-6 md:col-span-2 ${i % 2 ? 'md:order-2' : ''}`}>
+                <div className={`grid place-items-center bg-[#e3f1ec] p-6 md:col-span-2 ${i % 2 ? 'md:order-2' : ''}`}>
                   <div className="w-full max-w-xs"><Art id={p.id} /></div>
                 </div>
                 <div className="p-7 md:col-span-3 md:p-10">
@@ -217,7 +205,7 @@ export default function App() {
             <h2 className="h2 max-w-3xl">Let’s make healthcare work better</h2>
             <dl className="mt-10 grid gap-8 md:grid-cols-3">
               {[
-                ['Investors', 'Ask me about Hakiki, what we have learned and what we need for a first hospital pilot.'],
+                ['Partners', 'Would you love to partner with us, in health technology, research or something close to it? Get in touch.'],
                 ['Institutions', 'I’m looking for health-tech scholarships, training, research and pilot partnerships.'],
                 ['Employers', 'I bring laboratory training and hands-on software work to health teams.'],
               ].map(([who, text]) => (

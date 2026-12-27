@@ -2,9 +2,9 @@
 
 /* Colours come from a stained blood film: eosin pink, methylene violet, azure */
 @theme {
-  --color-slide: #f1f0f8;
-  --color-ink: #1c1b3a;
-  --color-violet: #5b3fa8;
+  --color-slide: #eef6f3;
+  --color-ink: #0f2a22;
+  --color-violet: #1b7a5f;
   --color-eosin: #e4597b;
   --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
   --font-sans: 'Figtree Variable', system-ui, sans-serif;
@@ -21,8 +21,8 @@ section[id] { scroll-margin-top: 70px; }
   .btn { display: inline-flex; align-items: center; border-radius: 999px; padding: 0.75rem 1.4rem; font-weight: 700; transition: transform 0.15s; }
   .btn:hover { transform: translateY(-2px); }
   .chip { border-radius: 999px; background: white; padding: 0.4rem 0.9rem; font-weight: 600; font-size: 0.9rem; }
-  .eyepiece { border-radius: 999px; background: var(--color-ink); padding: 14px; box-shadow: 0 30px 70px -20px rgb(91 63 168 / 0.45); }
-  .portrait { display: grid; place-items: center; overflow: hidden; aspect-ratio: 4 / 5; width: 100%; max-width: 280px; margin-inline: auto; border-radius: 140px 140px 24px 24px; background: #e6e1fa; }
+  .eyepiece { border-radius: 999px; background: var(--color-ink); padding: 14px; box-shadow: 0 30px 70px -20px rgb(27 122 95 / 0.45); }
+  .portrait { display: grid; place-items: center; overflow: hidden; aspect-ratio: 4 / 5; width: 100%; max-width: 280px; margin-inline: auto; border-radius: 140px 140px 24px 24px; background: #d3ece3; }
 }
 
 /* Project illustrations */
@@ -42,18 +42,18 @@ section[id] { scroll-margin-top: 70px; }
 }
 html.dark {
   color-scheme: dark;
-  --color-slide: #100f22;
-  --color-ink: #eceaf8;
+  --color-slide: #071612;
+  --color-ink: #e6f4ef;
 }
-html.dark .bg-white { background-color: #1a1933; }
-html.dark .bg-ink { background-color: #1f1c47; }
-html.dark button.bg-ink, html.dark a.bg-ink { background-color: #5b3fa8; }
-html.dark .text-violet { color: #b8a6f5; }
-html.dark .chip { background: #100f22; }
-html.dark .portrait, html.dark .bg-\[\#e6e1fa\] { background-color: #282550; }
+html.dark .bg-white { background-color: #0e241d; }
+html.dark .bg-ink { background-color: #103328; }
+html.dark button.bg-ink, html.dark a.bg-ink { background-color: #1b7a5f; }
+html.dark .text-violet { color: #4fd1ab; }
+html.dark .chip { background: #071612; }
+html.dark .portrait, html.dark .bg-\[\#d3ece3\] { background-color: #16392d; }
 html.dark .bg-\[\#fbe4ea\] { background-color: #3b2036; }
-html.dark .bg-\[\#eceaf8\] { background-color: #24224a; }
+html.dark .bg-\[\#e3f1ec\] { background-color: #133429; }
 html.dark .bg-rose-50 { background-color: #3d1d30; }
 html.dark .bg-amber-50 { background-color: #3a2e17; }
-html.dark .eyepiece { background: #34315f; }
-html.dark circle[stroke='#e8e6f2'] { stroke: #34315f; }
+html.dark .eyepiece { background: #21493b; }
+html.dark circle[stroke='#dcebe6'] { stroke: #21493b; }

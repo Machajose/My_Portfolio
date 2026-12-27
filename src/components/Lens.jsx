@@ -70,7 +70,7 @@ export default function Lens() {
           circle(c.x, c.y, c.r)
           ctx.fillStyle = '#e3d4ee'
           ctx.fill()
-          ctx.fillStyle = '#5b3fa8'
+          ctx.fillStyle = '#1b7a5f'
           for (let i = 0; i < 3; i++) {
             const a = c.p + i * 2.1
             circle(c.x + Math.cos(a) * c.r * 0.34, c.y + Math.sin(a) * c.r * 0.34, c.r * 0.34)
@@ -102,11 +102,11 @@ export default function Lens() {
       ctx.save()
       circle(lens.x, lens.y, R)
       ctx.clip()
-      ctx.fillStyle = '#1c1b3a'
+      ctx.fillStyle = '#0f2a22'
       ctx.fillRect(0, 0, size, size)
       ctx.lineWidth = 1
       const near = pos.filter((c) => Math.hypot(c.x - lens.x, c.y - lens.y) < R * 1.5)
-      ctx.strokeStyle = 'rgba(122,196,235,0.45)'
+      ctx.strokeStyle = 'rgba(41,171,135,0.45)'
       for (let i = 0; i < near.length; i++) {
         for (let j = i + 1; j < near.length; j++) {
           if (Math.hypot(near[i].x - near[j].x, near[i].y - near[j].y) < size / 5) {
@@ -119,10 +119,10 @@ export default function Lens() {
       }
       for (const c of near) {
         circle(c.x, c.y, c.r)
-        ctx.strokeStyle = c.white ? '#ff8fab' : 'rgba(184,170,240,0.55)'
+        ctx.strokeStyle = c.white ? '#ff8fab' : 'rgba(143,240,207,0.55)'
         ctx.stroke()
         circle(c.x, c.y, c.white ? 5 : 3)
-        ctx.fillStyle = c.white ? '#ff8fab' : '#8fd3ff'
+        ctx.fillStyle = c.white ? '#ff8fab' : '#8ff0cf'
         ctx.fill()
         if (c.white) ctx.strokeRect(c.x - c.r - 5, c.y - c.r - 5, c.r * 2 + 10, c.r * 2 + 10)
       }
